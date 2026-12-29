@@ -1,7 +1,10 @@
 ---
 name: ldk-delivery-closeout
-description: Close substantive code, document, presentation, and experiment-design deliverables with evidence tied to the exact version delivered. Use during artifact work and before reporting completion, especially after revisions and handoffs. Skip trivial replies and one-step low-risk edits. Supplement, rather than replace, relevant domain acceptance checks.
+description: "Evidence-based delivery closeout and quality assurance: verify the exact final version of code, documents, presentations, scientific simulations and experiment designs against fixed acceptance criteria. Use for end-to-end testing, regression checks, reproducibility audits, artifact verification, handoffs, and before reporting completion after revisions. Distinguish implementation, execution, verification, scientific validity, and delivery; skip trivial replies and one-step low-risk edits. Supplement relevant domain checks."
 license: MIT
+metadata:
+  author: korNobie
+  version: "1.0.0"
 ---
 
 # Delivery Closeout

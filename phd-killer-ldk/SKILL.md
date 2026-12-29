@@ -1,10 +1,13 @@
 ---
 name: phd-killer-ldk
-description: Audit scientific paper claims for reproducible arithmetic, statistical, mathematical, physical, source, figure, pointwise graph-model and code inconsistencies; distinguish local corrections from conclusion-changing faults and unresolved provenance. Use for paper verification, adversarial scientific review, and evidence-based research-integrity triage.
+description: "Scientific paper review and reproducibility audit: verify research claims, calculations, statistics, equations, physical assumptions, citations and source provenance; extract plot and graph data via auditable digitization, check pointwise formula consistency, and distinguish local errors from conclusion-changing failures. Use for research paper verification, adversarial peer review, figure and data integrity checks, and evidence-based research-integrity triage; never infer misconduct or intent from an inconsistency."
 license: MIT
+metadata:
+  author: korNobie
+  version: "1.1.1"
 ---
 # PhD Killer LDK
-Version 1.1.0 — claim-level evidence audit, never a person-level fraud detector.
+Version 1.1.1 — claim-level evidence audit, never a person-level fraud detector.
 
 ## Decision contract
 For each paper, independently answer: (1) is a stated result reproducible? (2) would the corrected result alter the central claim? (3) what evidence, if any, remains inconsistent in the source record? Keep these separate. An error, unsupported conclusion, or unavailable raw data does not establish intentional falsification. Do not assign an author a misconduct probability, infer intent, or use reputational labels. A formal finding may be reported only from an identified final authoritative record and within its exact scope. The skill name is not a verdict.
