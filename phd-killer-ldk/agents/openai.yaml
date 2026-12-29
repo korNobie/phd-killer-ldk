@@ -1,0 +1,5 @@
+interface:
+  display_name: "PhD Killer LDK"
+  short_description: "Audit paper claims, graph formulas, and conclusion-critical errors"
+  default_prompt: "Use PhD Killer LDK to independently verify the paper's claims, recompute the evidence, and distinguish local errors from conclusion-changing errors and unresolved provenance."
+

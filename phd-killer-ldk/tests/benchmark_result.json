@@ -1,0 +1,306 @@
+{
+  "total": 48,
+  "correct": 48,
+  "public": {
+    "n": 15,
+    "correct": 15
+  },
+  "synthetic": {
+    "n": 33,
+    "correct": 33
+  },
+  "public_grim_literal_baseline": {
+    "n": 12,
+    "correct": 9
+  },
+  "rows": [
+    {
+      "id": "GRIM-1",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-2",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-3",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-4",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-5",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-6",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-7",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-8",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-9",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-10",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-11",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "GRIM-12",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "STAT-01",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "STAT-02",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "STAT-03",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S01",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S02",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S03",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S04",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S05",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S06",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S07",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S08",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S09",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S10",
+      "expected": "NOT_APPLICABLE",
+      "actual": "NOT_APPLICABLE",
+      "pass_": true
+    },
+    {
+      "id": "S11",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S12",
+      "expected": "NOT_APPLICABLE",
+      "actual": "NOT_APPLICABLE",
+      "pass_": true
+    },
+    {
+      "id": "S13",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S14",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S15",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S16",
+      "expected": "NOT_APPLICABLE",
+      "actual": "NOT_APPLICABLE",
+      "pass_": true
+    },
+    {
+      "id": "S17",
+      "expected": "THRESHOLD_UNCHANGED",
+      "actual": "THRESHOLD_UNCHANGED",
+      "pass_": true
+    },
+    {
+      "id": "S18",
+      "expected": "THRESHOLD_UNCHANGED",
+      "actual": "THRESHOLD_UNCHANGED",
+      "pass_": true
+    },
+    {
+      "id": "S19",
+      "expected": "THRESHOLD_UNCHANGED",
+      "actual": "THRESHOLD_UNCHANGED",
+      "pass_": true
+    },
+    {
+      "id": "S20",
+      "expected": "THRESHOLD_CHANGED",
+      "actual": "THRESHOLD_CHANGED",
+      "pass_": true
+    },
+    {
+      "id": "S21",
+      "expected": "THRESHOLD_CHANGED",
+      "actual": "THRESHOLD_CHANGED",
+      "pass_": true
+    },
+    {
+      "id": "S22",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S23",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S24",
+      "expected": "NOT_APPLICABLE",
+      "actual": "NOT_APPLICABLE",
+      "pass_": true
+    },
+    {
+      "id": "S25",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S26",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S27",
+      "expected": "NOT_APPLICABLE",
+      "actual": "NOT_APPLICABLE",
+      "pass_": true
+    },
+    {
+      "id": "S28",
+      "expected": "HOLD_INPUT",
+      "actual": "HOLD_INPUT",
+      "pass_": true
+    },
+    {
+      "id": "S29",
+      "expected": "HOLD_INPUT",
+      "actual": "HOLD_INPUT",
+      "pass_": true
+    },
+    {
+      "id": "S30",
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "pass_": true
+    },
+    {
+      "id": "S31",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S32",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    },
+    {
+      "id": "S33",
+      "expected": "COMPATIBLE",
+      "actual": "COMPATIBLE",
+      "pass_": true
+    }
+  ]
+}

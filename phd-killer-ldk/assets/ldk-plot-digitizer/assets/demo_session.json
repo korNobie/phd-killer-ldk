@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source": "Synthetic demonstration; user-provided axis values",
+  "imageName": "demo.png",
+  "width": 470,
+  "height": 310,
+  "xScale": "linear",
+  "yScale": "linear",
+  "xUnit": "arb.",
+  "yUnit": "arb.",
+  "pixelError": 1,
+  "anchors": {
+    "x0": {
+      "p": 65,
+      "v": 0
+    },
+    "x1": {
+      "p": 425,
+      "v": 10
+    },
+    "y0": {
+      "p": 270,
+      "v": 0
+    },
+    "y1": {
+      "p": 30,
+      "v": 100
+    },
+    "xc": {
+      "p": 245,
+      "v": 5
+    },
+    "yc": {
+      "p": 150,
+      "v": 50
+    }
+  },
+  "points": [
+    {
+      "x": 155,
+      "y": 210,
+      "series": "demo"
+    },
+    {
+      "x": 335,
+      "y": 90,
+      "series": "demo"
+    }
+  ]
+}

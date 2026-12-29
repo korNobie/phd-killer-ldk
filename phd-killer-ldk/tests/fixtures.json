@@ -1,0 +1,637 @@
+[
+  {
+    "case": {
+      "id": "GRIM-1",
+      "kind": "grim",
+      "n": 32,
+      "mean": "7.22",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 1"
+  },
+  {
+    "case": {
+      "id": "GRIM-2",
+      "kind": "grim",
+      "n": 25,
+      "mean": "4.74",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 2"
+  },
+  {
+    "case": {
+      "id": "GRIM-3",
+      "kind": "grim",
+      "n": 29,
+      "mean": "5.23",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 3"
+  },
+  {
+    "case": {
+      "id": "GRIM-4",
+      "kind": "grim",
+      "n": 24,
+      "mean": "2.57",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 4"
+  },
+  {
+    "case": {
+      "id": "GRIM-5",
+      "kind": "grim",
+      "n": 27,
+      "mean": "6.77",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 5"
+  },
+  {
+    "case": {
+      "id": "GRIM-6",
+      "kind": "grim",
+      "n": 28,
+      "mean": "2.68",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 6"
+  },
+  {
+    "case": {
+      "id": "GRIM-7",
+      "kind": "grim",
+      "n": 29,
+      "mean": "7.01",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 7"
+  },
+  {
+    "case": {
+      "id": "GRIM-8",
+      "kind": "grim",
+      "n": 26,
+      "mean": "7.38",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 8"
+  },
+  {
+    "case": {
+      "id": "GRIM-9",
+      "kind": "grim",
+      "n": 27,
+      "mean": "3.14",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 9"
+  },
+  {
+    "case": {
+      "id": "GRIM-10",
+      "kind": "grim",
+      "n": 31,
+      "mean": "6.89",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 10"
+  },
+  {
+    "case": {
+      "id": "GRIM-11",
+      "kind": "grim",
+      "n": 25,
+      "mean": "5.00",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 11"
+  },
+  {
+    "case": {
+      "id": "GRIM-12",
+      "kind": "grim",
+      "n": 28,
+      "mean": "0.24",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://lhdjung.github.io/scrutiny/articles/grim-in-depth.html | Reconstructed values, pigs1 row 12"
+  },
+  {
+    "case": {
+      "id": "STAT-01",
+      "kind": "t_pvalue",
+      "df": 28,
+      "statistic": "0.2",
+      "reported": "0.84",
+      "tails": 2,
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://cran.r-project.org/web/packages/statcheck/statcheck.pdf | Examples; exactly transcribed displayed statistic, df, p"
+  },
+  {
+    "case": {
+      "id": "STAT-02",
+      "kind": "f_pvalue",
+      "df1": 2,
+      "df2": 28,
+      "statistic": "4.2",
+      "reported": "0.01",
+      "tails": 1,
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "public-reference",
+    "source_locator": "https://cran.r-project.org/web/packages/statcheck/statcheck.pdf | Examples; exactly transcribed displayed statistic, df, p"
+  },
+  {
+    "case": {
+      "id": "STAT-03",
+      "kind": "t_pvalue",
+      "df": 28,
+      "statistic": "2.0",
+      "reported": "0.05",
+      "relation": "lt",
+      "tails": 2,
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "public-reference",
+    "source_locator": "https://doi.org/10.3758/s13428-015-0664-2 | rounding example t(28)=2.0, p<.05"
+  },
+  {
+    "case": {
+      "id": "S01",
+      "kind": "ratio_percent",
+      "numerator": "12",
+      "denominator": "40",
+      "reported": "31"
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "local typo does not establish false conclusion"
+  },
+  {
+    "case": {
+      "id": "S02",
+      "kind": "ratio_percent",
+      "numerator": "12",
+      "denominator": "40",
+      "reported": "30"
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "corrected local percentage"
+  },
+  {
+    "case": {
+      "id": "S03",
+      "kind": "relative_change_percent",
+      "before": "3.7",
+      "after": "2.4",
+      "reported": "-64.8"
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "remaining fraction vs reduction"
+  },
+  {
+    "case": {
+      "id": "S04",
+      "kind": "relative_change_percent",
+      "before": "3.7",
+      "after": "2.4",
+      "reported": "-35.14"
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "correct reduction"
+  },
+  {
+    "case": {
+      "id": "S05",
+      "kind": "exact_ratio",
+      "numerator": "100",
+      "denominator": "2",
+      "reported": "50000"
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "units pre-normalized mV/mA"
+  },
+  {
+    "case": {
+      "id": "S06",
+      "kind": "exact_ratio",
+      "numerator": "100",
+      "denominator": "2",
+      "reported": "50"
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "mV/mA"
+  },
+  {
+    "case": {
+      "id": "S07",
+      "kind": "exact_ratio",
+      "numerator": "1.86",
+      "denominator": "10",
+      "reported": "0.19"
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "valid rounding"
+  },
+  {
+    "case": {
+      "id": "S08",
+      "kind": "grim",
+      "n": 10,
+      "mean": "3.14",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "known integer lattice"
+  },
+  {
+    "case": {
+      "id": "S09",
+      "kind": "grim",
+      "n": 50,
+      "mean": "3.14",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "same mean compatible with other n"
+  },
+  {
+    "case": {
+      "id": "S10",
+      "kind": "grim",
+      "n": 10,
+      "mean": "3.14",
+      "eligible": false
+    },
+    "expected": "NOT_APPLICABLE",
+    "source": "synthetic",
+    "concept": "weighted/composite"
+  },
+  {
+    "case": {
+      "id": "S11",
+      "kind": "mean_median_sd",
+      "mean": "11.30",
+      "median": "7.71",
+      "sd": "3.41",
+      "same_population": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "necessary condition"
+  },
+  {
+    "case": {
+      "id": "S12",
+      "kind": "mean_median_sd",
+      "mean": "11.30",
+      "median": "7.71",
+      "sd": "3.41",
+      "same_population": false
+    },
+    "expected": "NOT_APPLICABLE",
+    "source": "synthetic",
+    "concept": "different population"
+  },
+  {
+    "case": {
+      "id": "S13",
+      "kind": "mean_median_sd",
+      "mean": "5.0",
+      "median": "4.9",
+      "sd": "1.0",
+      "same_population": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "necessary condition only"
+  },
+  {
+    "case": {
+      "id": "S14",
+      "kind": "mann_whitney_extreme",
+      "n1": 3,
+      "n2": 3,
+      "reported": "0.001",
+      "independent_untied_exact_two_sided": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "cannot attain reported p"
+  },
+  {
+    "case": {
+      "id": "S15",
+      "kind": "mann_whitney_extreme",
+      "n1": 3,
+      "n2": 3,
+      "reported": "0.100",
+      "independent_untied_exact_two_sided": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "same tiny N exact"
+  },
+  {
+    "case": {
+      "id": "S16",
+      "kind": "mann_whitney_extreme",
+      "n1": 3,
+      "n2": 3,
+      "reported": "0.001",
+      "independent_untied_exact_two_sided": false
+    },
+    "expected": "NOT_APPLICABLE",
+    "source": "synthetic",
+    "concept": "ties etc unknown"
+  },
+  {
+    "case": {
+      "id": "S17",
+      "kind": "threshold_counterfactual",
+      "reported_a": "31",
+      "reported_b": "20",
+      "corrected_a": "30",
+      "corrected_b": "20",
+      "threshold": "5",
+      "direction": "ge"
+    },
+    "expected": "THRESHOLD_UNCHANGED",
+    "source": "synthetic",
+    "concept": "local numeric defect not conclusion change"
+  },
+  {
+    "case": {
+      "id": "S18",
+      "kind": "threshold_counterfactual",
+      "reported_a": "62",
+      "reported_b": "50",
+      "corrected_a": "60.5",
+      "corrected_b": "50",
+      "threshold": "10",
+      "direction": "ge"
+    },
+    "expected": "THRESHOLD_UNCHANGED",
+    "source": "synthetic",
+    "concept": "individual correction A"
+  },
+  {
+    "case": {
+      "id": "S19",
+      "kind": "threshold_counterfactual",
+      "reported_a": "62",
+      "reported_b": "50",
+      "corrected_a": "62",
+      "corrected_b": "51.5",
+      "threshold": "10",
+      "direction": "ge"
+    },
+    "expected": "THRESHOLD_UNCHANGED",
+    "source": "synthetic",
+    "concept": "individual correction B"
+  },
+  {
+    "case": {
+      "id": "S20",
+      "kind": "threshold_counterfactual",
+      "reported_a": "62",
+      "reported_b": "50",
+      "corrected_a": "60.5",
+      "corrected_b": "51.5",
+      "threshold": "10",
+      "direction": "ge"
+    },
+    "expected": "THRESHOLD_CHANGED",
+    "source": "synthetic",
+    "concept": "joint threshold fails"
+  },
+  {
+    "case": {
+      "id": "S21",
+      "kind": "threshold_counterfactual",
+      "reported_a": "2",
+      "reported_b": "3",
+      "corrected_a": "4",
+      "corrected_b": "3",
+      "threshold": "0",
+      "direction": "le"
+    },
+    "expected": "THRESHOLD_CHANGED",
+    "source": "synthetic",
+    "concept": "direction flips"
+  },
+  {
+    "case": {
+      "id": "S22",
+      "kind": "prior_graph",
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ],
+      "strict_prior": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "impossible chronology not fabrication"
+  },
+  {
+    "case": {
+      "id": "S23",
+      "kind": "prior_graph",
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "strict_prior": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "legitimate chronology"
+  },
+  {
+    "case": {
+      "id": "S24",
+      "kind": "prior_graph",
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ],
+      "strict_prior": false
+    },
+    "expected": "NOT_APPLICABLE",
+    "source": "synthetic",
+    "concept": "nonchronological relations"
+  },
+  {
+    "case": {
+      "id": "S25",
+      "kind": "z_pvalue",
+      "statistic": "1.96",
+      "tails": 2,
+      "reported": "0.05",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "rounded significance boundary"
+  },
+  {
+    "case": {
+      "id": "S26",
+      "kind": "z_pvalue",
+      "statistic": "0.0",
+      "tails": 2,
+      "reported": "0.001",
+      "eligible": true
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "zero statistic near p=1"
+  },
+  {
+    "case": {
+      "id": "S27",
+      "kind": "z_pvalue",
+      "statistic": "0.0",
+      "tails": 2,
+      "reported": "0.001",
+      "eligible": false
+    },
+    "expected": "NOT_APPLICABLE",
+    "source": "synthetic",
+    "concept": "adjusted/unknown test"
+  },
+  {
+    "case": {
+      "id": "S28",
+      "kind": "ratio_percent",
+      "numerator": "12",
+      "denominator": "0",
+      "reported": "31"
+    },
+    "expected": "HOLD_INPUT",
+    "source": "synthetic",
+    "concept": "invalid denominator"
+  },
+  {
+    "case": {
+      "id": "S29",
+      "kind": "unknown"
+    },
+    "expected": "HOLD_INPUT",
+    "source": "synthetic",
+    "concept": "unsupported family"
+  },
+  {
+    "case": {
+      "id": "S30",
+      "kind": "exact_difference",
+      "a": "5.01",
+      "b": "5.00",
+      "reported": "-0.01"
+    },
+    "expected": "INCONSISTENT",
+    "source": "synthetic",
+    "concept": "sign reversed"
+  },
+  {
+    "case": {
+      "id": "S31",
+      "kind": "z_pvalue",
+      "statistic": "-1.0",
+      "tails": 1,
+      "reported": "0.84",
+      "eligible": true
+    },
+    "expected": "COMPATIBLE",
+    "source": "synthetic",
+    "concept": "signed one-tailed"
+  },
+  {
+    "expected": "COMPATIBLE",
+    "case": {
+      "tails": 2,
+      "reported": "0.999999992",
+      "eligible": true,
+      "id": "S32",
+      "statistic": "0.0000000100",
+      "df": 28,
+      "kind": "t_pvalue"
+    },
+    "source": "synthetic",
+    "concept": "reviewer near-zero t cancellation adverse"
+  },
+  {
+    "expected": "COMPATIBLE",
+    "case": {
+      "kind": "f_pvalue",
+      "id": "S33",
+      "df2": 28,
+      "tails": 1,
+      "df1": 1,
+      "statistic": "0.000000000000000100",
+      "eligible": true,
+      "reported": "0.999999992"
+    },
+    "source": "synthetic",
+    "concept": "near-zero F cancellation adverse"
+  }
+]

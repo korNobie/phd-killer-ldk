@@ -1,0 +1,27 @@
+{
+  "scipy": "1.17.1",
+  "fixed_grid": 784,
+  "max_abs_error": 8.129386053212784e-12,
+  "bad": [],
+  "oracle_disagreements": [
+    {
+      "case": {
+        "kind": "t_pvalue",
+        "statistic": "0.0000000100",
+        "reported": "0.05",
+        "df": 1,
+        "tails": 2,
+        "eligible": true
+      },
+      "scipy": [
+        0.9999999905136262,
+        0.9999999905136262
+      ],
+      "analytic_cauchy": [
+        0.9999999936019713,
+        0.9999999936656333
+      ]
+    }
+  ],
+  "scope": "finite numerical grid; no universal error guarantee"
+}

@@ -1,0 +1,315 @@
+{
+  "scope": "Frozen synthetic fixtures, not real-paper accuracy or authenticity",
+  "correct": 40,
+  "total": 40,
+  "rows": [
+    {
+      "id": "affine-clean",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "isolated-outlier",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "piecewise-drift",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "minority-deviation",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "missing-frozen-id",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "duplicate-id",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Duplicate or unexpected point ID; reconcile source",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "posthoc-fit",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Model parameters must be declared or frozen on disjoint training",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "training-leak",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Training/holdout not separated or receipt absent",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "frozen-holdout",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "fixed-quadratic",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "Each frozen point has a continuity witness for the same fixed formula and calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "fixed-nonlinear-flag",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "At least one outer point rectangle contradicts fixed formula",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "fixed-pole-hold",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "expression-injection-hold",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "fixed-nondependency-hold",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Fixed formula requires exact parameters; use shared_affine for bounded parameters",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "common-offset-false-pass",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "common-offset-witness",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "deterministic-curve-not-raw",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "negative-slope",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "zero-slope",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "original-demo-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "original-demo-altered-pixel",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "bad-third-tick",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Ticks not strictly monotone",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "outside-calibration",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "log-axis-correct",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "log-axis-linearized-adverse",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "log-axis-nondecade",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "One common parameter witness fits every frozen point under one valid nominal calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "malformed-id-sequence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Freeze unique expected IDs (1\u2013500)",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "tick-dual-conflict",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Each tick must declare exactly one representation",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "mutually-incompatible-shared-slopes",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "pass": true,
+      "reason": "No shared affine parameter satisfies even relaxed outer rectangles",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "pole-inside-interval",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "unsampled-extremum",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "unsafe-attribute",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "No common witness",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "nonlinear-continuity-valid",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true,
+      "reason": "Each frozen point has a continuity witness for the same fixed formula and calibration",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "bad-visible-tick",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true,
+      "reason": "Tick calibration inconsistent",
+      "raw_authenticity": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "image-hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    },
+    {
+      "id": "third-tick-missing",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    },
+    {
+      "id": "binding-missing",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    },
+    {
+      "id": "valid-hash-nonimage",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    },
+    {
+      "id": "session-source-mismatch",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    },
+    {
+      "id": "session-source-mismatch-rehashed",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "pass": true
+    }
+  ]
+}

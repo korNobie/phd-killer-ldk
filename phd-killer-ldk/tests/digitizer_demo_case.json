@@ -1,0 +1,124 @@
+{
+  "source": "Original bundled synthetic demonstration | demo/panel A | SHA256 56fe0a514713701967945015289238c3fd7313f8b5e129fc73d822ca3701aec8",
+  "mapping": "pixel",
+  "source_role": "DIGITIZED",
+  "x_unit": "arb.",
+  "y_unit": "arb.",
+  "role": "simulated_curve",
+  "x_axis": {
+    "scale": "linear",
+    "unit": "arb.",
+    "ticks": [
+      {
+        "pixel": [
+          "64",
+          "66"
+        ],
+        "value": "0"
+      },
+      {
+        "pixel": [
+          "424",
+          "426"
+        ],
+        "value": "10"
+      },
+      {
+        "pixel": [
+          "244",
+          "246"
+        ],
+        "value": "5"
+      }
+    ]
+  },
+  "y_axis": {
+    "scale": "linear",
+    "unit": "arb.",
+    "ticks": [
+      {
+        "pixel": [
+          "269",
+          "271"
+        ],
+        "value": "0"
+      },
+      {
+        "pixel": [
+          "29",
+          "31"
+        ],
+        "value": "100"
+      },
+      {
+        "pixel": [
+          "149",
+          "151"
+        ],
+        "value": "50"
+      }
+    ]
+  },
+  "expected_ids": [
+    "d1",
+    "d2"
+  ],
+  "points": [
+    {
+      "id": "d1",
+      "x": [
+        "154",
+        "156"
+      ],
+      "y": [
+        "209",
+        "211"
+      ]
+    },
+    {
+      "id": "d2",
+      "x": [
+        "334",
+        "336"
+      ],
+      "y": [
+        "89",
+        "91"
+      ]
+    }
+  ],
+  "model": {
+    "kind": "shared_affine",
+    "parameter_origin": "declared",
+    "a": "10",
+    "b": "0"
+  },
+  "train_ids": [],
+  "training_receipt": null,
+  "acquisition_manifest": {
+    "source": "Original bundled synthetic demonstration",
+    "page_panel": "demo/panel A",
+    "crop_dpi": "native 470x310",
+    "series": "demo",
+    "image_sha256": "56fe0a514713701967945015289238c3fd7313f8b5e129fc73d822ca3701aec8",
+    "session_sha256_canonical": "618ea1b0dda8ec362d78cb5a33b4b98dce95edc1c5691efb32c59c4b19c9423d",
+    "session_source": "Synthetic demonstration; user-provided axis values",
+    "image_name": "demo.png",
+    "expected_ids": [
+      "d1",
+      "d2"
+    ],
+    "bindings": {
+      "d1": 0,
+      "d2": 1
+    },
+    "role": "simulated_curve",
+    "point_grid_freeze": "synthetic registered d1,d2",
+    "model": {
+      "kind": "shared_affine",
+      "parameter_origin": "declared",
+      "a": "10",
+      "b": "0"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source": "Original bundled synthetic demonstration",
+  "page_panel": "demo/panel A",
+  "crop_dpi": "native 470x310",
+  "series": "demo",
+  "image_sha256": "56fe0a514713701967945015289238c3fd7313f8b5e129fc73d822ca3701aec8",
+  "session_sha256_canonical": "618ea1b0dda8ec362d78cb5a33b4b98dce95edc1c5691efb32c59c4b19c9423d",
+  "session_source": "Synthetic demonstration; user-provided axis values",
+  "image_name": "demo.png",
+  "expected_ids": [
+    "d1",
+    "d2"
+  ],
+  "bindings": {
+    "d1": 0,
+    "d2": 1
+  },
+  "role": "simulated_curve",
+  "point_grid_freeze": "synthetic registered d1,d2",
+  "model": {
+    "kind": "shared_affine",
+    "parameter_origin": "declared",
+    "a": "10",
+    "b": "0"
+  }
+}

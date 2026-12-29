@@ -1,0 +1,127 @@
+<!doctype html><html lang="ko"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LDK Graph Digitizer</title>
+<style>body{font:16px system-ui;margin:24px;max-width:1100px;color:#172338}h1{font-size:1.55rem}fieldset{border:1px solid #a8b7c9;padding:12px;border-radius:8px;margin:10px 0}label{display:inline-block;margin:5px}input,select,button{padding:6px;font:inherit}button{cursor:pointer;margin:3px}#src{width:min(96%,560px)}canvas{display:block;max-width:100%;height:auto;cursor:crosshair;border:1px solid #a8b7c9}#status{white-space:pre-wrap;line-height:1.45;min-height:2em}small{color:#425b77}</style>
+<h1>그래프 역산 · CSV 추출</h1>
+<p>이미지 선택 → 축별 눈금 2개 보정 → 데이터 점 클릭 → 저장. 인터넷 전송 없음.</p>
+<fieldset><legend>1. 원본과 축</legend>
+<input id="img" type="file" accept="image/png,image/jpeg,image/webp">
+<label>출처·페이지·패널 <input id="src" placeholder="DOI 또는 파일명 / Fig. 2b / 300 dpi"></label><br>
+<label>X <select id="xs"><option>linear</option><option>log10</option></select></label>
+<label>단위 <input id="xu" size="7"></label>
+<label>Y <select id="ys"><option>linear</option><option>log10</option></select></label>
+<label>단위 <input id="yu" size="7"></label>
+<label>± pixel <input id="px" type="number" min="0" step="0.1" value="1" style="width:75px"></label>
+</fieldset>
+<fieldset><legend>2. 아래 그래프에서 클릭할 항목</legend>
+<label><select id="mode"><option value="x0">X 기준 눈금 1</option><option value="x1">X 기준 눈금 2</option><option value="y0">Y 기준 눈금 1</option><option value="y1">Y 기준 눈금 2</option><option value="xc">X 검산 눈금 (선택)</option><option value="yc">Y 검산 눈금 (선택)</option><option value="point">데이터 점</option></select></label>
+<label>눈금 값 <input id="tick" type="number" step="any" placeholder="실제 표시값"></label>
+<label>Series <input id="series" value="series_1"></label>
+<button id="undo">마지막 점 취소</button><button id="reset">전체 보정 초기화</button>
+<br><small>눈금 값은 클릭 전에 입력합니다. 축 범위 바깥은 추출하지 않습니다. 서로 다른 Y축은 새 세션에서 처리합니다.</small>
+</fieldset>
+<canvas id="cv" width="1" height="1" aria-label="그래프 이미지"></canvas>
+<div id="status" role="status"></div>
+<button id="csv">CSV 저장</button><button id="json">Session JSON 저장</button><button id="png">Overlay PNG 저장</button>
+<script id="plot-core">
+const Plot = (() => {
+ const finite=(v)=>typeof v==="number"&&Number.isFinite(v);
+ const fail=m=>{throw new Error(m)};
+ function axis(a,b,scale,e) {
+   if(![a.p,b.p,a.v,b.v,e].every(finite)||e<0)fail("Missing or invalid tick calibration");
+   if(scale!=="linear"&&scale!=="log10")fail("Unsupported scale");
+   if(Math.abs(b.p-a.p)<=2*e)fail("Tick uncertainty overlaps; choose farther ticks");
+   if(a.v===b.v)fail("Two different tick values required");
+   if(scale==="log10"&&Math.min(a.v,b.v)<=0)fail("Log10 tick values must be positive");
+   return {a,b,scale,e};
+ }
+ function point(p,c) {
+   if(!finite(p))fail("Invalid coordinate");
+   let {a,b,e,scale}=c;
+   if(p<Math.min(a.p,b.p)||p>Math.max(a.p,b.p))fail("Point outside calibration ticks; choose outer ticks");
+   let f=scale==="log10"?Math.log10:(v)=>v, g=scale==="log10"?(v)=>10**v:(v)=>v;
+   let y0=f(a.v),y1=f(b.v);
+   const calc=(q,l,h)=>g(y0+(q-l)/(h-l)*(y1-y0));
+   const out=[];
+   for(const q of [p-e,p+e])for(const l of [a.p-e,a.p+e])for(const h of [b.p-e,b.p+e])out.push(calc(q,l,h));
+   let result={value:calc(p,a.p,b.p),min:Math.min(...out),max:Math.max(...out)};
+   if(!Object.values(result).every(finite)||(scale==="log10"&&result.min<=0))fail("Numeric overflow/underflow; rescale the panel");
+   return result;
+ }
+ function calibration(s){
+   const a=s.anchors;
+   if(!a?.x0||!a?.x1||!a?.y0||!a?.y1)fail("Set four calibration ticks first");
+   return {x:axis(a.x0,a.x1,s.xScale,s.pixelError),y:axis(a.y0,a.y1,s.yScale,s.pixelError)};
+ }
+ function check(s,c){
+   const out={};
+   for(const k of ["x","y"]){
+     const a=s.anchors[k+"c"];
+     if(!a){out[k]="NOT_CHECKED";continue}
+     const b=point(a.p,c[k]);out[k]=finite(a.v)&&a.v>=b.min-1e-12*Math.max(Math.abs(b.min),1e-300)&&a.v<=b.max+1e-12*Math.max(Math.abs(b.max),1e-300)?"PASS":"HOLD";
+   }
+   return out;
+ }
+ const csvQuote=(s)=>'"'+( /^[\s]*[=+@-]/.test(String(s))?"'":"")+String(s).replace(/"/g,'""')+'"';
+ function csv(s){
+   const c=calibration(s),q=check(s,c);
+   if(q.x==="HOLD"||q.y==="HOLD")fail("Independent tick mismatch: fix calibration");
+   if(!s.points?.length)fail("No points picked");
+   return [["series","x_unit","y_unit","px","py","x","x_min","x_max","y","y_min","y_max","x_tick_check","y_tick_check","evidence"].join(","),...s.points.map(p=>{
+      const x=point(p.x,c.x),y=point(p.y,c.y);
+      return [csvQuote(p.series),csvQuote(s.xUnit||""),csvQuote(s.yUnit||""),p.x,p.y,x.value,x.min,x.max,y.value,y.min,y.max,q.x,q.y,"DIGITIZED"].join(",");
+   })].join("\n")+"\n";
+ }
+ return {axis,point,calibration,check,csv};
+})();
+
+</script>
+<script>
+"use strict";
+const $=i=>document.getElementById(i),cv=$("cv"),ctx=cv.getContext("2d");
+let image=null, imageName="", anchors={}, points=[];
+function session(){
+ return {version:1,source:$("src").value.trim(),imageName,width:cv.width,height:cv.height,
+ xScale:$("xs").value,yScale:$("ys").value,xUnit:$("xu").value.trim(),yUnit:$("yu").value.trim(),
+ pixelError:Number($("px").value),anchors,points};
+}
+function msg(t){$("status").textContent=t}
+function redraw(t){
+ if(image){ctx.drawImage(image,0,0);const mark=(x,y,c)=>{ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,Math.max(3,cv.width/280),0,Math.PI*2);ctx.fill();};
+ for(const [k,o] of Object.entries(anchors))mark(o.x,o.y,k.endsWith("c")?"#a51fc4":"#f29a00");
+ for(const p of points)mark(p.x,p.y,"#df0424");
+ }
+ let tCheck="";try{const s=session(),q=Plot.check(s,Plot.calibration(s));tCheck=" | X 검산 "+q.x+" / Y 검산 "+q.y;}catch(e){if(Object.keys(anchors).length>=4)tCheck=" | "+e.message;}
+ msg((t||"")+"\n축 클릭 "+Object.keys(anchors).join(", ")+" | 점 "+points.length+tCheck);
+}
+$("img").addEventListener("change",()=>{
+ const f=$("img").files[0];if(!f)return;
+ if(!/^image\/(png|jpeg|webp)$/.test(f.type)){msg("PNG·JPEG·WebP만 지원합니다.");return}
+ const url=URL.createObjectURL(f),i=new Image();
+ i.onload=()=>{URL.revokeObjectURL(url);if(i.naturalWidth*i.naturalHeight>60000000){msg("이미지가 너무 큽니다. 한 패널만 잘라주세요.");return;}
+ image=i;imageName=f.name;cv.width=i.naturalWidth;cv.height=i.naturalHeight;anchors={};points=[];$("mode").value="x0";redraw("이미지를 불러왔습니다.");};
+ i.onerror=()=>{URL.revokeObjectURL(url);msg("이미지를 열 수 없습니다.");};i.src=url;
+});
+cv.addEventListener("click",ev=>{
+ if(!image){msg("먼저 이미지를 선택하세요.");return}
+ const b=cv.getBoundingClientRect(),x=(ev.clientX-b.left-cv.clientLeft)*cv.width/cv.clientWidth,y=(ev.clientY-b.top-cv.clientTop)*cv.height/cv.clientHeight;
+ if(x<0||y<0||x>cv.width||y>cv.height)return;
+ const m=$("mode").value;
+ if(m==="point"){
+   try{const s=session(),c=Plot.calibration(s);Plot.point(x,c.x);Plot.point(y,c.y);points.push({x,y,series:$("series").value.trim()||"series_1"});redraw("데이터 점을 추가했습니다.");}catch(e){msg(e.message);}
+ }else{
+   if($("tick").value===""){msg("클릭 전에 눈금 값을 입력하세요.");return}
+   const v=Number($("tick").value);if(!Number.isFinite(v)){msg("눈금 값을 확인하세요.");return}
+   anchors[m]={x,y,p:m[0]==="x"?x:y,v};
+   if(m==="x0")$("mode").value="x1";else if(m==="x1")$("mode").value="y0";else if(m==="y0")$("mode").value="y1";else $("mode").value="point";
+   $("tick").value="";redraw("눈금을 기록했습니다.");
+ }
+});
+$("undo").onclick=()=>{points.pop();redraw("마지막 점을 취소했습니다.");};
+$("reset").onclick=()=>{anchors={};points=[];$("mode").value="x0";redraw("보정을 초기화했습니다.");};
+for(const id of ["xs","ys","px"])$(id).onchange=()=>redraw("");
+function save(blob,name){const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
+$("csv").onclick=()=>{try{if($("px").value==="")throw new Error("픽셀 오차를 입력하세요.");save(new Blob([Plot.csv(session())],{type:"text/csv;charset=utf-8"}),"points.csv");}catch(e){msg(e.message);}};
+$("json").onclick=()=>save(new Blob([JSON.stringify(session(),null,2)],{type:"application/json"}),"session.json");
+$("png").onclick=()=>{if(image)cv.toBlob(b=>{if(b)save(b,"overlay.png");});};
+</script>
+</html>
