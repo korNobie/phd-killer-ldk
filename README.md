@@ -1,4 +1,20 @@
-# PhD Killer LDK v1.1.0
+# LDK Research Skills | Codex & Claude
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**Evidence first. Claims second. Reproduce before release.**
+
+An open-source research skill suite for scientific writing, adversarial paper verification, and reproducible delivery. Designed for Codex, Claude Code, and Agent Skills-compatible workflows. MIT licensed.
+
+| Skill | Use it to | Download |
+| --- | --- | --- |
+| **Paper Production** | Turn traceable evidence into a clear manuscript, reviewer response, or conference paper. | [ZIP](ldk-paper-production-mit.zip) |
+| **PhD Killer LDK** | Audit arithmetic, graph-level consistency, provenance, and conclusion-changing faults. | [ZIP](PhD_Killer_LDK_v1.1.0_MIT.zip) |
+| **Delivery Closeout** | Bind end-to-end verification and final delivery to the exact artifact version. | [ZIP](ldk-delivery-closeout-mit.zip) |
+
+The tools flag reproducibility gaps and unsupported conclusions; they do not determine misconduct or certify scientific truth. Feedback, reproducible counterexamples, and documented issues are welcome.
+
+## PhD Killer LDK v1.1.0
 
 Evidence-gated scientific paper verification and auditable graph reverse reconstruction.
 
