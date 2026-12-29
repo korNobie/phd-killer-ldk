@@ -1,0 +1,21 @@
+# Review and release checklist
+
+## Evidence before prose
+For each key claim record: exact sentence; specific artifact and locator; evidence type; named population and denominator; units and comparator; uncertainty or boundary; reproducibility pointer (artifact, revision/commit, command, seed, environment as relevant); resulting action. For each review item record: source; question in plain language; how addressed; page/figure/line; residual risk. Distinguish a reviewer's observation from an inference about intent.
+
+- Define the modeled object, ports/reference planes, initial and boundary conditions, stimulus or loads, and simplifying omissions. Explain why consequential inputs were chosen: measured, public reference, sensitivity-tested or synthetic. Do not label a synthetic assumption an industry standard without evidence.
+- Provide one traceable case from input to recommendation to outcome. Tie every headline number to a figure, table, equation, source, code or result record. Label measured, simulated, extracted and assumed quantities; define proxy scores and equality at decision thresholds.
+- Distinguish what to inspect, the permitted action, the selected action and demonstrated success. Compare against a matched structural baseline. Freeze inputs, preprocessing, labels and thresholds before scoring. Clarify overlap between label generation and method rules. Tuning on an evaluation set makes that evaluation in-sample; generalization requires an untouched predeclared holdout or justified external replication. Preserve difficult cases, failures, null results, missing cases and unexercised branches in the denominator. Repeating an unchanged test is not new evidence.
+- Credit closest primary work, preserve data/figure provenance, respect licenses and reuse only under valid permission. Follow venue authorship and current AI disclosure requirements. Do not manufacture dates, authorship, records, measurements or claims of tool use. For a journal extension, cite the prior version, identify substantive additions and check venue prior-publication, rights and reuse policies. Add data/code availability and license statements where required; anonymize links as permitted without concealing reuse from editors. Remove unauthorized information from screenshots.
+
+## Two different reviews
+1. **Cold reader:** Supply the exact PDF without the author's pitch. Ask what problem is solved, which inputs and model produce which output, what the comparator isolates, what improves and by how much in which population, and what remains unproven. Revise if the reader must open code or trust the abstract without explanation.
+2. **Evidence and red team:** Supply the exact PDF and authorized evidence. Recompute headline ratios, confirm matched comparators and cohort, request a positive control and a falsifiable counterexample. Trace claimed effects and figure arrows to source. Test whether a trivial policy of never acting or always refusing would achieve the same metric. Verify plot/table units and captions. Return version-bound PASS/FIX/HOLD and reason. A consensus or aggregate agreement does not itself establish independent replication.
+
+## Before release
+- Verify original submission and approved scope; preserve adverse evidence and traceable versions. Do not describe a removed unsupported claim as implemented.
+- Re-render the exact final PDF. Inspect every page for limits, column alignment, line breaks, tables, font readability, cropped elements, caption legibility and proofreading. Compare unchanged text when edits have restricted scope.
+- Keep owner approval, format validation, provider send success and venue acceptance/replacement as distinct states. Preserve both original and returned PDFs when the validator changes the file; check visually and textually. Track actual receipt/status. Do not infer them from a draft email, certificate or file name.
+
+## Blind evidence audit
+When authorized, provide exact inputs and fixed evaluation criteria; withhold expected answers and prior reviewer votes. Require a specific source locator, reproducible check, and falsifier. State shared model/data dependence, unavailable reviews and uninspected inputs. Preserve adverse findings; revisit changed passages and dependencies. No reviewer can grant submission authority.

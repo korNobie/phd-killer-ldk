@@ -1,6 +1,7 @@
 ---
 name: phd-killer-ldk
 description: Audit scientific paper claims for reproducible arithmetic, statistical, mathematical, physical, source, figure, pointwise graph-model and code inconsistencies; distinguish local corrections from conclusion-changing faults and unresolved provenance. Use for paper verification, adversarial scientific review, and evidence-based research-integrity triage.
+license: MIT
 ---
 # PhD Killer LDK
 Version 1.1.0 — claim-level evidence audit, never a person-level fraud detector.
