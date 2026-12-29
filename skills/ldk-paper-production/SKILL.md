@@ -1,11 +1,15 @@
 ---
 name: ldk-paper-production
-description: Draft, revise, and audit scientific and engineering manuscripts, research-linked conference posters, and reviewer responses using traceable evidence. Use for paper development, review-driven revision, and camera-ready checks; not routine proofreading, standalone slide design, or venue discovery. Never grants submission or sharing authority.
+description: "Scientific writing and academic paper production: draft, revise, and audit scientific and engineering research manuscripts, journal articles, conference posters, peer review responses, and camera-ready submissions using traceable evidence. Use for research paper writing, manuscript revision, claim-to-evidence checks, citation and figure review, and reviewer response; not routine proofreading, standalone slide design, or venue discovery. Never grants submission or sharing authority."
 license: MIT
-compatibility: Works with Codex, Claude, and other Agent Skills-compatible agents. Requires access to authorized source materials; PDF rendering, independent review, and numerical reproduction depend on the available environment.
+metadata:
+  author: korNobie
+  version: "1.0.2"
 ---
 
-# LDK Paper Production v1.0.1
+# LDK Paper Production v1.0.2
+
+**Compatibility:** Works with Codex, Claude, and other Agent Skills-compatible agents. Requires access to authorized source materials; PDF rendering, independent review, and numerical reproduction depend on the available environment.
 
 Write a paper its author can explain, its technical reader can understand without opening the code or raw dataset, and its reviewer can verify against the evidence. Use the venue's current template and the author's approved scope. Apply any compatible evidence or style workflow without changing facts or claim strength. Do not repeat completed reviews unless the evaluated evidence or revision changes.
 
